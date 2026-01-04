@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: newsRecommend
+
+  mvc:
+    hidden-method:
+      filter:
+        enabled: true
+  profiles:
+    active: 'druid' #开启druid配置文件
+  servlet: #配置文件上传
+    multipart:
+      max-file-size: 5MB
+    encoding:
+      charset: UTF-8
+server:
+  port: 9181
+  servlet:
+    session:
+      timeout: 10m
+
+mybatis-plus:
+  configuration:
+    #    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+    cache-enabled: false
+
+
+management:
+  endpoints:
+    enabled-by-default: true #暴露所有端点信息
+    web:
+      exposure:
+        include: '*'  #以web方式暴露
