@@ -183,8 +183,8 @@ public class newsGetTask {
 
                 news.setType(moduleName);
                 news.setAuthor(userName);
-
-//                newsService.save(news);
+                // 写入数据库
+                newsService.save(news);
                 if (news.getAvatar() != null)
                     System.out.println(news.getTitle());
             }
